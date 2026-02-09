@@ -1,5 +1,5 @@
 import { useState, useCallback, useMemo } from 'react';
-import { Todo, FilterType } from '../types';
+import type { Todo, FilterType } from '../types';
 
 export const useTodos = (initialTodos: Todo[] = []) => {
   const [todos, setTodos] = useState<Todo[]>(initialTodos);
