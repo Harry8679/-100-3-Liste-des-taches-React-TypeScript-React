@@ -1,4 +1,4 @@
-import { TodoFilterProps, FilterType } from '../types';
+import type { TodoFilterProps, FilterType } from '../types';
 
 export const TodoFilter = ({ currentFilter, onFilterChange, counts }: TodoFilterProps) => {
   const filters: { value: FilterType; label: string; count: number }[] = [
