@@ -1,4 +1,4 @@
-import { TodoListProps } from '../types';
+import type { TodoListProps } from '../types';
 import { useTodos } from '../hooks/useTodos';
 import { TodoForm } from './TodoForm';
 import { TodoItem } from './TodoItem';
@@ -8,7 +8,7 @@ import { TodoStats } from './TodoStats';
 export const TodoList = ({ initialTodos = [] }: TodoListProps) => {
   const {
     todos,
-    allTodos,
+    // allTodos,
     filter,
     stats,
     addTodo,
