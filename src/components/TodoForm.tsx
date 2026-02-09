@@ -1,5 +1,5 @@
 import { useState, FormEvent } from 'react';
-import { TodoFormProps } from '../types';
+import type{ TodoFormProps } from '../types';
 
 export const TodoForm = ({ onAdd }: TodoFormProps) => {
   const [input, setInput] = useState('');
