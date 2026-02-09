@@ -1,4 +1,4 @@
-import { TodoItemProps } from '../types';
+import type { TodoItemProps } from '../types';
 
 export const TodoItem = ({ todo, onToggle, onDelete }: TodoItemProps) => {
   const formatDate = (date: Date) => {
