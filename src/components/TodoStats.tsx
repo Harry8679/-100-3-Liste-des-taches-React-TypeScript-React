@@ -1,4 +1,4 @@
-import { TodoStatsProps } from '../types';
+import type { TodoStatsProps } from '../types';
 
 export const TodoStats = ({ total, active, completed, completionRate }: TodoStatsProps) => {
   return (
