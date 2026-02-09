@@ -5,5 +5,5 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
   ],
-  base: '/-100-3-Liste-des-taches-React-TypeScript-React'
+  base: '/-100-3-Liste-des-taches-React-TypeScript-React/'
 })
